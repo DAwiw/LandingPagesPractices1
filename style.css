@@ -1,0 +1,107 @@
+css/* ตั้งค่าพื้นฐานล้างขอบหน้าเว็บ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* เปลี่ยนฟอนต์ให้อ่านง่ายขึ้น */
+}
+
+/* 1. จัดตำแหน่งแถบเมนูบนสุด (ซ้าย-ขวา) */
+header {
+    background-color: #1e1b4b;
+    color: white;
+    display: flex;
+    justify-content: space-between; /* แยกโลโก้ไว้ซ้าย เมนูไว้ขวา */
+    align-items: center;
+    padding: 20px 5%;
+}
+header nav a {
+    color: #cbd5e1; /* เปลี่ยนเป็นสีเทาอ่อน สบายตากว่า */
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease; /* ทำให้สีค่อยๆ เปลี่ยนตอนชี้เมาส์ */
+}
+/* 📌 เพิ่มเอฟเฟกต์ชี้เมาส์ที่เมนู */
+header nav a:hover {
+    color: #38bdf8; /* ชี้แล้วเปลี่ยนเป็นสีฟ้าสดใส */
+}
+
+/* 2. จัดส่วนแบนเนอร์ตรงกลาง */
+.hero {
+    background-color: #f8fafc;
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero h1 {
+    color: #1e1b4b;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.hero p {
+    color: #64748b;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.btn-cta {
+    background-color: #db2777; /* สีชมพูเข้ม */
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s; /* เคลื่อนไหวให้นุ่มนวล */
+}
+/* 📌 เพิ่มเอฟเฟกต์ชี้เมาส์ที่ปุ่ม */
+.btn-cta:hover {
+    background-color: #be185d; /* ชี้แล้วสีชมพูจะเข้มขึ้น */
+    transform: scale(1.05); /* ชี้แล้วปุ่มจะขยายใหญ่ขึ้นนิดนึงดูมีมิติ */
+    transform: transform 5.2s;
+}
+/* 3. จัดกลุ่มกล่องบริการเรียงหน้ากระดาน */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* ระยะห่างระหว่างกล่อง */
+    padding: 60px 5%;
+    flex-wrap: wrap; /* ถ้ายาวเกินให้ตัดลงบรรทัดใหม่ */
+}
+.card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    padding: 30px 20px;
+    border-radius: 16px; /* ขอบโค้งมนสวยขึ้น */
+    width: 280px;
+    text-align: center;
+    color: #1e1b4b;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+/* 📌 เพิ่มเอฟเฟกต์ชี้เมาส์ที่ตัวกล่อง */
+.card:hover {
+    transform: translateY(-10px); /* ชี้แล้วกล่องจะลอยขึ้นข้างบน */
+    border-color: #6366f1; /* ขอบเปลี่ยนเป็นสีม่วง */
+    box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.2); /* เพิ่มเงาสีม่วงฟุ้งๆ */
+}
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #4f46e5;
+}
+.card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.5;
+}
+/* 4. ท้ายเว็บ */
+/* 4. ท้ายเว็บ */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+    font-size: 14px;
+}
