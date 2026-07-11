@@ -6,6 +6,10 @@ html<!DOCTYPE html>
     <title>ฝึกเขียนเว็บ</title>
     <!-- เชื่อมโยงไฟล์ CSS -->
     <link rel="stylesheet" href="style.css">
+    <!-- ดึง SweetAlert2 มาใช้งาน -->
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
 </head>
 <body>
 
@@ -23,7 +27,8 @@ html<!DOCTYPE html>
     <section class="hero">
         <h1>✨ ยินดีต้อนรับสู่เว็บไซต์ของเรา</h1>
         <p>สร้างสรรค์โค้ดที่สะอาดและใช้งานได้จริง</p>
-        <button class="btn-cta">เริ่มต้นใช้งาน</button>
+        <button class="btn-cta" onclick="showSuccessAlert()">เริ่มต้นใช้งาน</button>
+
     </section>
 
     <!-- 3. ส่วนกล่องบริการ 3 คอลัมน์ -->
@@ -37,6 +42,21 @@ html<!DOCTYPE html>
     <footer>
         <p>© 2026 My Website. All rights reserved.</p>
     </footer>
+<script>
+function showSuccessAlert() {
+    Swal.fire({
+        title: '✨ ยินดีด้วย!',
+        text: 'คุณได้เริ่มต้นใช้งานระบบฝึกเขียนเว็บเรียบร้อยแล้ว',
+        icon: 'success',
+        confirmButtonText: 'ลุยกันต่อเลย',
+        confirmButtonColor: '#db2777', /* ใช้สีชมพูเข้มโทนเดียวกับปุ่มของคุณ */
+        background: '#ffffff',
+        customClass: {
+            title: 'my-alert-title'
+        }
+    });
+}
+</script>
 
 </body>
 </html>

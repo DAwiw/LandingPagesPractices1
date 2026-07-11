@@ -58,7 +58,6 @@ header nav a:hover {
 .btn-cta:hover {
     background-color: #be185d; /* ชี้แล้วสีชมพูจะเข้มขึ้น */
     transform: scale(1.05); /* ชี้แล้วปุ่มจะขยายใหญ่ขึ้นนิดนึงดูมีมิติ */
-    transform: transform 5.2s;
 }
 /* 3. จัดกลุ่มกล่องบริการเรียงหน้ากระดาน */
 .services {
